@@ -1,0 +1,11 @@
+streamlit
+torch
+transformers
+librosa
+soundfile
+pydub
+google-generativeai
+numpy
+scipy
+ipython
+accelerate

@@ -1,0 +1,80 @@
+/* Main app styling */
+.stApp {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.main {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Header styling */
+.header-description {
+    color: #666;
+    font-size: 1.1em;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Message styling */
+.user-message {
+    background: #e3f2fd;
+    padding: 1rem;
+    border-radius: 10px;
+    margin: 0.5rem 0;
+    border-left: 4px solid #2196f3;
+}
+
+.assistant-message {
+    background: #f3e5f5;
+    padding: 1rem;
+    border-radius: 10px;
+    margin: 0.5rem 0;
+    border-left: 4px solid #9c27b0;
+}
+
+/* Button styling */
+.stButton button {
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.stButton button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* File uploader styling */
+.stFileUploader {
+    border: 2px dashed #667eea;
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+/* Tab styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 2rem;
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 50px;
+    white-space: pre-wrap;
+    background-color: #f0f2f6;
+    border-radius: 8px 8px 0px 0px;
+    gap: 1rem;
+    padding: 0 2rem;
+}
+
+/* Sidebar styling */
+.css-1d391kg {
+    background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+}
+
+.css-1d391kg h1, .css-1d391kg h2, .css-1d391kg h3 {
+    color: white !important;
+}
